@@ -1,0 +1,69 @@
+{
+  "smoke_passed": 4,
+  "smoke_total": 4,
+  "smoke": [
+    {
+      "seconds": 1.5986120700836182,
+      "tokens": 3,
+      "text": "42",
+      "name": "arith",
+      "ok": true
+    },
+    {
+      "seconds": 1.008150577545166,
+      "tokens": 6,
+      "text": "native nvfp4 ok",
+      "name": "exact",
+      "ok": true
+    },
+    {
+      "seconds": 0.4397242069244385,
+      "tokens": 2,
+      "text": "Kentucky",
+      "name": "location",
+      "ok": true
+    },
+    {
+      "seconds": 6.72829794883728,
+      "tokens": 46,
+      "text": "```python\ndef fib(n):\n    a, b = 0, 1\n    for _ in range(n):\n        a, b = b, a + b\n    return a\n```",
+      "name": "code",
+      "ok": true
+    }
+  ],
+  "single_long": {
+    "seconds": 37.562124490737915,
+    "tokens": 261,
+    "tok_s": 6.948488764642625
+  },
+  "ramp": [
+    {
+      "concurrency": 1,
+      "seconds": 9.888062477111816,
+      "tokens": 68,
+      "tok_s": 6.87697920167895,
+      "errors": []
+    },
+    {
+      "concurrency": 2,
+      "seconds": 10.621536254882812,
+      "tokens": 136,
+      "tok_s": 12.804174154890223,
+      "errors": []
+    },
+    {
+      "concurrency": 4,
+      "seconds": 9.842430114746094,
+      "tokens": 272,
+      "tok_s": 27.63545149205429,
+      "errors": []
+    },
+    {
+      "concurrency": 8,
+      "seconds": 10.02760362625122,
+      "tokens": 544,
+      "tok_s": 54.25024963849436,
+      "errors": []
+    }
+  ]
+}

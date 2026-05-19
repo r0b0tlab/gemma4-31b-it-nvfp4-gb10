@@ -1,0 +1,6 @@
+(APIServer pid=116981) WARNING 05-18 23:56:20 [modelopt.py:1024] Detected ModelOpt NVFP4 checkpoint (quant_algo=NVFP4). Please note that the format is experimental and could change in future.
+(EngineCore pid=117082) INFO 05-18 23:56:31 [__init__.py:652] Using FlashInferCutlassNvFp4LinearKernel for NVFP4 GEMM
+(APIServer pid=116981) INFO 05-18 23:56:20 [config.py:101] Gemma4 model has heterogeneous head dimensions (head_dim=256, global_head_dim=512). Forcing TRITON_ATTN backend to prevent mixed-backend numerical divergence.
+(EngineCore pid=117082) INFO 05-18 23:56:31 [cuda.py:312] Using AttentionBackendEnum.TRITON_ATTN backend.
+(EngineCore pid=117082) INFO 05-19 00:01:20 [kv_cache_utils.py:1710] GPU KV cache size: 125,702 tokens
+(EngineCore pid=117082) INFO 05-19 00:01:20 [kv_cache_utils.py:1711] Maximum concurrency for 8,192 tokens per request: 15.34x
